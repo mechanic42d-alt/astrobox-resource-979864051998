@@ -1,0 +1,48 @@
+{
+  "item": {
+    "id": "979864051998",
+    "restype": "watchface",
+    "name": "浮时",
+    "description": "浮时 · Time Afloat\n\n把分钟读成一杯浅青色液体的高度。左上的数字表示小时，液面在 0 到 60 的刻度上显示当前分钟。\n\n- 倾斜手环，液面和三颗浮冰会随重力移动。\n- 轻点表盘，液面掠过一道微光，右侧短暂显示当前分钟。\n- 开启手环熄屏显示后，可以查看简化的时分与液位指示。\n\n适配小米手环 10、10 NFC、11、11 NFC。",
+    "preview": [
+      "media/01-倾腕与液位.jpg",
+      "media/02-轻敲显示分钟.jpg",
+      "media/03-熄屏显示.jpg",
+      "media/04-倾腕与轻敲.webp"
+    ],
+    "icon": "media/浮时-正方形图标.png",
+    "cover": "media/00-浮时-分钟刻度头图.jpg",
+    "author": [
+      {
+        "name": "914173667",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10": {
+      "version": "1.0.0",
+      "file_name": "downloads/浮时-小米手环-r16长按修复.bin",
+      "versionCode": 65536
+    },
+    "xmb10nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/浮时-小米手环-r16长按修复.bin",
+      "versionCode": 65536
+    },
+    "xmb11": {
+      "version": "1.0.0",
+      "file_name": "downloads/浮时-小米手环-r16长按修复.bin",
+      "versionCode": 65536
+    },
+    "xmb11nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/浮时-小米手环-r16长按修复.bin",
+      "versionCode": 65536
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
