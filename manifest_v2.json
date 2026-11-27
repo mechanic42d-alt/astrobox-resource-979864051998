@@ -22,24 +22,48 @@
   "links": [],
   "downloads": {
     "xmb10": {
-      "version": "1.0.0",
-      "file_name": "downloads/浮时-小米手环-r16长按修复.bin",
-      "versionCode": 65536
+      "version": "1.0.1",
+      "file_name": "downloads/浮时-小米手环11-r17深黑试装.bin",
+      "versionCode": 65537,
+      "updatelogs": [
+        {
+          "version": "1.0.1",
+          "content": "优化深黑配色的颜色过渡，减少色阶断层。\n优化液体动画，减少卡顿。"
+        }
+      ]
     },
     "xmb10nfc": {
-      "version": "1.0.0",
-      "file_name": "downloads/浮时-小米手环-r16长按修复.bin",
-      "versionCode": 65536
+      "version": "1.0.1",
+      "file_name": "downloads/浮时-小米手环11-r17深黑试装.bin",
+      "versionCode": 65537,
+      "updatelogs": [
+        {
+          "version": "1.0.1",
+          "content": "优化深黑配色的颜色过渡，减少色阶断层。\n优化液体动画，减少卡顿。"
+        }
+      ]
     },
     "xmb11": {
-      "version": "1.0.0",
-      "file_name": "downloads/浮时-小米手环-r16长按修复.bin",
-      "versionCode": 65536
+      "version": "1.0.1",
+      "file_name": "downloads/浮时-小米手环11-r17深黑试装.bin",
+      "versionCode": 65537,
+      "updatelogs": [
+        {
+          "version": "1.0.1",
+          "content": "优化深黑配色的颜色过渡，减少色阶断层。\n优化液体动画，减少卡顿。"
+        }
+      ]
     },
     "xmb11nfc": {
-      "version": "1.0.0",
-      "file_name": "downloads/浮时-小米手环-r16长按修复.bin",
-      "versionCode": 65536
+      "version": "1.0.1",
+      "file_name": "downloads/浮时-小米手环11-r17深黑试装.bin",
+      "versionCode": 65537,
+      "updatelogs": [
+        {
+          "version": "1.0.1",
+          "content": "优化深黑配色的颜色过渡，减少色阶断层。\n优化液体动画，减少卡顿。"
+        }
+      ]
     }
   },
   "ext": {
